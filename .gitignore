@@ -1,0 +1,16 @@
+# Binaries
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Build output
+/bin/
+/obj/
+
+# Go module cache
+/go.sum
+
+# Editor files
+.vscode/
+.idea/
